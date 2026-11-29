@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-11-28T23:23:18Z",
+  "bijgewerkt": "2026-11-29T05:44:31Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
@@ -21,14 +21,14 @@
       "rank": 2,
       "team": "Adelaide Giants",
       "logo": "https://www.mlbstatic.com/team-logos/4064.svg",
-      "wins": 4,
+      "wins": 5,
       "losses": 3,
-      "pct": ".571",
-      "games_back": "1.5",
-      "streak": "W3",
-      "runs_scored": 48,
-      "runs_allowed": 31,
-      "run_differential": 17
+      "pct": ".625",
+      "games_back": "1.0",
+      "streak": "W4",
+      "runs_scored": 64,
+      "runs_allowed": 32,
+      "run_differential": 32
     },
     {
       "rank": 3,
@@ -48,13 +48,13 @@
       "team": "Sydney Blue Sox",
       "logo": "https://www.mlbstatic.com/team-logos/4069.svg",
       "wins": 0,
-      "losses": 5,
+      "losses": 6,
       "pct": ".000",
-      "games_back": "4.5",
-      "streak": "L5",
-      "runs_scored": 10,
-      "runs_allowed": 40,
-      "run_differential": -30
+      "games_back": "5.0",
+      "streak": "L6",
+      "runs_scored": 11,
+      "runs_allowed": 56,
+      "run_differential": -45
     }
   ]
 }
