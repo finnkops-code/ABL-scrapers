@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-03T06:18:44Z",
+  "bijgewerkt": "2026-12-04T07:31:32Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
@@ -9,13 +9,13 @@
       "team": "Perth Heat",
       "logo": "https://www.mlbstatic.com/team-logos/4068.svg",
       "wins": 5,
-      "losses": 1,
-      "pct": ".833",
+      "losses": 2,
+      "pct": ".714",
       "games_back": "-",
-      "streak": "W1",
-      "runs_scored": 34,
-      "runs_allowed": 18,
-      "run_differential": 16
+      "streak": "L1",
+      "runs_scored": 38,
+      "runs_allowed": 30,
+      "run_differential": 8
     },
     {
       "rank": 2,
@@ -24,7 +24,7 @@
       "wins": 5,
       "losses": 3,
       "pct": ".625",
-      "games_back": "1.0",
+      "games_back": "0.5",
       "streak": "W4",
       "runs_scored": 64,
       "runs_allowed": 32,
@@ -37,7 +37,7 @@
       "wins": 4,
       "losses": 4,
       "pct": ".500",
-      "games_back": "2.0",
+      "games_back": "1.5",
       "streak": "L1",
       "runs_scored": 39,
       "runs_allowed": 42,
@@ -47,14 +47,14 @@
       "rank": 4,
       "team": "Sydney Blue Sox",
       "logo": "https://www.mlbstatic.com/team-logos/4069.svg",
-      "wins": 0,
+      "wins": 1,
       "losses": 6,
-      "pct": ".000",
-      "games_back": "5.0",
-      "streak": "L6",
-      "runs_scored": 11,
-      "runs_allowed": 56,
-      "run_differential": -45
+      "pct": ".143",
+      "games_back": "4.0",
+      "streak": "W1",
+      "runs_scored": 23,
+      "runs_allowed": 60,
+      "run_differential": -37
     }
   ]
 }
