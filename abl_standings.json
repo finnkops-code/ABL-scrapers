@@ -1,60 +1,60 @@
 {
-  "bijgewerkt": "2026-12-05T06:09:27Z",
+  "bijgewerkt": "2026-12-05T19:54:03Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
   "standings": [
     {
       "rank": 1,
-      "team": "Adelaide Giants",
-      "logo": "https://www.mlbstatic.com/team-logos/4064.svg",
+      "team": "Perth Heat",
+      "logo": "https://www.mlbstatic.com/team-logos/4068.svg",
       "wins": 6,
       "losses": 3,
       "pct": ".667",
       "games_back": "-",
-      "streak": "W5",
-      "runs_scored": 69,
-      "runs_allowed": 34,
-      "run_differential": 35
+      "streak": "W1",
+      "runs_scored": 54,
+      "runs_allowed": 44,
+      "run_differential": 10
     },
     {
       "rank": 2,
-      "team": "Perth Heat",
-      "logo": "https://www.mlbstatic.com/team-logos/4068.svg",
-      "wins": 5,
-      "losses": 3,
-      "pct": ".625",
-      "games_back": "0.5",
-      "streak": "L2",
-      "runs_scored": 40,
-      "runs_allowed": 33,
-      "run_differential": 7
+      "team": "Brisbane Bandits",
+      "logo": "https://www.mlbstatic.com/team-logos/4065.svg",
+      "wins": 6,
+      "losses": 5,
+      "pct": ".545",
+      "games_back": "1.0",
+      "streak": "W2",
+      "runs_scored": 51,
+      "runs_allowed": 52,
+      "run_differential": -1
     },
     {
       "rank": 3,
-      "team": "Brisbane Bandits",
-      "logo": "https://www.mlbstatic.com/team-logos/4065.svg",
-      "wins": 4,
+      "team": "Adelaide Giants",
+      "logo": "https://www.mlbstatic.com/team-logos/4064.svg",
+      "wins": 6,
       "losses": 5,
-      "pct": ".444",
-      "games_back": "2.0",
+      "pct": ".545",
+      "games_back": "1.0",
       "streak": "L2",
-      "runs_scored": 41,
-      "runs_allowed": 47,
-      "run_differential": -6
+      "runs_scored": 74,
+      "runs_allowed": 44,
+      "run_differential": 30
     },
     {
       "rank": 4,
       "team": "Sydney Blue Sox",
       "logo": "https://www.mlbstatic.com/team-logos/4069.svg",
       "wins": 2,
-      "losses": 6,
-      "pct": ".250",
-      "games_back": "3.5",
-      "streak": "W2",
-      "runs_scored": 26,
-      "runs_allowed": 62,
-      "run_differential": -36
+      "losses": 7,
+      "pct": ".222",
+      "games_back": "4.0",
+      "streak": "L1",
+      "runs_scored": 37,
+      "runs_allowed": 76,
+      "run_differential": -39
     }
   ]
 }
