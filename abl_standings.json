@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-09T19:59:23Z",
+  "bijgewerkt": "2026-12-10T13:07:18Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
@@ -9,52 +9,52 @@
       "team": "Perth Heat",
       "logo": "https://www.mlbstatic.com/team-logos/4068.svg",
       "wins": 7,
-      "losses": 3,
-      "pct": ".700",
+      "losses": 4,
+      "pct": ".636",
       "games_back": "-",
-      "streak": "W2",
+      "streak": "L1",
       "runs_scored": 58,
-      "runs_allowed": 47,
-      "run_differential": 11
+      "runs_allowed": 56,
+      "run_differential": 2
     },
     {
       "rank": 2,
       "team": "Adelaide Giants",
       "logo": "https://www.mlbstatic.com/team-logos/4064.svg",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
-      "pct": ".583",
-      "games_back": "1.0",
-      "streak": "W1",
-      "runs_scored": 77,
+      "pct": ".615",
+      "games_back": "-",
+      "streak": "W2",
+      "runs_scored": 86,
       "runs_allowed": 46,
-      "run_differential": 31
+      "run_differential": 40
     },
     {
       "rank": 3,
       "team": "Brisbane Bandits",
       "logo": "https://www.mlbstatic.com/team-logos/4065.svg",
       "wins": 6,
-      "losses": 6,
-      "pct": ".500",
+      "losses": 7,
+      "pct": ".462",
       "games_back": "2.0",
-      "streak": "L1",
-      "runs_scored": 53,
-      "runs_allowed": 55,
-      "run_differential": -2
+      "streak": "L2",
+      "runs_scored": 61,
+      "runs_allowed": 65,
+      "run_differential": -4
     },
     {
       "rank": 4,
       "team": "Sydney Blue Sox",
       "logo": "https://www.mlbstatic.com/team-logos/4069.svg",
-      "wins": 2,
+      "wins": 3,
       "losses": 8,
-      "pct": ".200",
-      "games_back": "5.0",
-      "streak": "L2",
-      "runs_scored": 40,
-      "runs_allowed": 80,
-      "run_differential": -40
+      "pct": ".273",
+      "games_back": "4.0",
+      "streak": "W1",
+      "runs_scored": 50,
+      "runs_allowed": 88,
+      "run_differential": -38
     }
   ]
 }
