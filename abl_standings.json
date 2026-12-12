@@ -1,60 +1,60 @@
 {
-  "bijgewerkt": "2026-12-11T08:54:41Z",
+  "bijgewerkt": "2026-12-12T05:09:53Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
   "standings": [
     {
       "rank": 1,
-      "team": "Perth Heat",
-      "logo": "https://www.mlbstatic.com/team-logos/4068.svg",
-      "wins": 7,
-      "losses": 4,
-      "pct": ".636",
+      "team": "Adelaide Giants",
+      "logo": "https://www.mlbstatic.com/team-logos/4064.svg",
+      "wins": 9,
+      "losses": 5,
+      "pct": ".643",
       "games_back": "-",
-      "streak": "L1",
-      "runs_scored": 58,
-      "runs_allowed": 56,
-      "run_differential": 2
+      "streak": "W3",
+      "runs_scored": 90,
+      "runs_allowed": 47,
+      "run_differential": 43
     },
     {
       "rank": 2,
-      "team": "Adelaide Giants",
-      "logo": "https://www.mlbstatic.com/team-logos/4064.svg",
-      "wins": 8,
+      "team": "Perth Heat",
+      "logo": "https://www.mlbstatic.com/team-logos/4068.svg",
+      "wins": 7,
       "losses": 5,
-      "pct": ".615",
-      "games_back": "-",
-      "streak": "W2",
-      "runs_scored": 86,
-      "runs_allowed": 46,
-      "run_differential": 40
+      "pct": ".583",
+      "games_back": "1.0",
+      "streak": "L2",
+      "runs_scored": 59,
+      "runs_allowed": 60,
+      "run_differential": -1
     },
     {
       "rank": 3,
       "team": "Brisbane Bandits",
       "logo": "https://www.mlbstatic.com/team-logos/4065.svg",
       "wins": 6,
-      "losses": 7,
-      "pct": ".462",
-      "games_back": "2.0",
-      "streak": "L2",
-      "runs_scored": 61,
-      "runs_allowed": 65,
-      "run_differential": -4
+      "losses": 8,
+      "pct": ".429",
+      "games_back": "3.0",
+      "streak": "L3",
+      "runs_scored": 65,
+      "runs_allowed": 71,
+      "run_differential": -6
     },
     {
       "rank": 4,
       "team": "Sydney Blue Sox",
       "logo": "https://www.mlbstatic.com/team-logos/4069.svg",
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
-      "pct": ".273",
+      "pct": ".333",
       "games_back": "4.0",
-      "streak": "W1",
-      "runs_scored": 50,
-      "runs_allowed": 88,
-      "run_differential": -38
+      "streak": "W2",
+      "runs_scored": 56,
+      "runs_allowed": 92,
+      "run_differential": -36
     }
   ]
 }
