@@ -1,6 +1,6 @@
 {
-  "bijgewerkt": "2026-12-13T11:48:18Z",
-  "bron": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2025-11-08&endDate=2026-12-13&hydrate=team,venue | https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2026-12-13&endDate=2028-01-17&hydrate=team,venue",
+  "bijgewerkt": "2026-12-14T03:18:51Z",
+  "bron": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2025-11-09&endDate=2026-12-14&hydrate=team,venue | https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2026-12-14&endDate=2028-01-18&hydrate=team,venue",
   "season": 2026,
   "results": [
     {
