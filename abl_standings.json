@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-18T12:00:05Z",
+  "bijgewerkt": "2026-12-18T17:38:28Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
@@ -21,27 +21,27 @@
       "rank": 2,
       "team": "Brisbane Bandits",
       "logo": "https://www.mlbstatic.com/team-logos/4065.svg",
-      "wins": 9,
+      "wins": 10,
       "losses": 8,
-      "pct": ".529",
-      "games_back": "3.5",
-      "streak": "W3",
-      "runs_scored": 90,
-      "runs_allowed": 80,
-      "run_differential": 10
+      "pct": ".556",
+      "games_back": "3.0",
+      "streak": "W4",
+      "runs_scored": 99,
+      "runs_allowed": 87,
+      "run_differential": 12
     },
     {
       "rank": 3,
       "team": "Perth Heat",
       "logo": "https://www.mlbstatic.com/team-logos/4068.svg",
       "wins": 7,
-      "losses": 8,
-      "pct": ".467",
-      "games_back": "4.5",
-      "streak": "L5",
-      "runs_scored": 68,
-      "runs_allowed": 81,
-      "run_differential": -13
+      "losses": 9,
+      "pct": ".438",
+      "games_back": "5.0",
+      "streak": "L6",
+      "runs_scored": 75,
+      "runs_allowed": 90,
+      "run_differential": -15
     },
     {
       "rank": 4,
