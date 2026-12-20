@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-19T20:54:00Z",
+  "bijgewerkt": "2026-12-20T03:45:34Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
@@ -8,14 +8,14 @@
       "rank": 1,
       "team": "Adelaide Giants",
       "logo": "https://www.mlbstatic.com/team-logos/4064.svg",
-      "wins": 13,
+      "wins": 14,
       "losses": 5,
-      "pct": ".722",
+      "pct": ".737",
       "games_back": "-",
-      "streak": "W7",
-      "runs_scored": 118,
-      "runs_allowed": 59,
-      "run_differential": 59
+      "streak": "W8",
+      "runs_scored": 122,
+      "runs_allowed": 62,
+      "run_differential": 60
     },
     {
       "rank": 2,
@@ -24,7 +24,7 @@
       "wins": 11,
       "losses": 8,
       "pct": ".579",
-      "games_back": "2.5",
+      "games_back": "3.0",
       "streak": "W5",
       "runs_scored": 104,
       "runs_allowed": 88,
@@ -37,7 +37,7 @@
       "wins": 7,
       "losses": 10,
       "pct": ".412",
-      "games_back": "5.5",
+      "games_back": "6.0",
       "streak": "L7",
       "runs_scored": 76,
       "runs_allowed": 95,
@@ -48,13 +48,13 @@
       "team": "Sydney Blue Sox",
       "logo": "https://www.mlbstatic.com/team-logos/4069.svg",
       "wins": 4,
-      "losses": 12,
-      "pct": ".250",
-      "games_back": "8.0",
-      "streak": "L4",
-      "runs_scored": 68,
-      "runs_allowed": 124,
-      "run_differential": -56
+      "losses": 13,
+      "pct": ".235",
+      "games_back": "9.0",
+      "streak": "L5",
+      "runs_scored": 71,
+      "runs_allowed": 128,
+      "run_differential": -57
     }
   ]
 }
