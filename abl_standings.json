@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-27T04:28:12Z",
+  "bijgewerkt": "2026-12-27T12:42:24Z",
   "bron": "https://statsapi.mlb.com/api/v1/standings?leagueId=595&season=2026&sportId=17",
   "season": 2026,
   "placeholder": false,
@@ -21,14 +21,14 @@
       "rank": 2,
       "team": "Brisbane Bandits",
       "logo": "https://www.mlbstatic.com/team-logos/4065.svg",
-      "wins": 11,
+      "wins": 13,
       "losses": 10,
-      "pct": ".524",
-      "games_back": "4.0",
-      "streak": "L2",
-      "runs_scored": 114,
-      "runs_allowed": 107,
-      "run_differential": 7
+      "pct": ".565",
+      "games_back": "3.0",
+      "streak": "W2",
+      "runs_scored": 141,
+      "runs_allowed": 112,
+      "run_differential": 29
     },
     {
       "rank": 3,
@@ -48,13 +48,13 @@
       "team": "Sydney Blue Sox",
       "logo": "https://www.mlbstatic.com/team-logos/4069.svg",
       "wins": 6,
-      "losses": 13,
-      "pct": ".316",
-      "games_back": "8.0",
-      "streak": "W2",
-      "runs_scored": 86,
-      "runs_allowed": 137,
-      "run_differential": -51
+      "losses": 15,
+      "pct": ".286",
+      "games_back": "9.0",
+      "streak": "L2",
+      "runs_scored": 91,
+      "runs_allowed": 164,
+      "run_differential": -73
     }
   ]
 }
