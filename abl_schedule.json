@@ -1,6 +1,6 @@
 {
-  "bijgewerkt": "2026-12-26T21:24:51Z",
-  "bron": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2025-11-21&endDate=2026-12-26&hydrate=team,venue | https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2026-12-26&endDate=2028-01-30&hydrate=team,venue",
+  "bijgewerkt": "2026-12-27T04:28:12Z",
+  "bron": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2025-11-22&endDate=2026-12-27&hydrate=team,venue | https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2026-12-27&endDate=2028-01-31&hydrate=team,venue",
   "season": 2026,
   "results": [
     {
@@ -32,6 +32,21 @@
       "home_score": 8,
       "played": true,
       "boxscore_url": "https://theabl.com.au/game/851294"
+    },
+    {
+      "league": "Australian Baseball League",
+      "date": "2026-11-22",
+      "game_number": 1,
+      "venue": "NSR Hire Ballpark",
+      "start_time": "2026-11-22T02:00:00Z",
+      "away_team": "Sydney Blue Sox",
+      "away_logo": "https://www.mlbstatic.com/team-logos/4069.svg",
+      "away_score": 2,
+      "home_team": "Perth Heat",
+      "home_logo": "https://www.mlbstatic.com/team-logos/4068.svg",
+      "home_score": 5,
+      "played": true,
+      "boxscore_url": "https://theabl.com.au/game/851253"
     }
   ],
   "schedule": [
