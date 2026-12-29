@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-29T14:35:39Z",
+  "bijgewerkt": "2026-12-29T23:07:04Z",
   "bron": "https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2025-11-24&endDate=2026-12-29&hydrate=team,venue | https://statsapi.mlb.com/api/v1/schedule?sportId=17&leagueId=595&startDate=2026-12-29&endDate=2028-02-02&hydrate=team,venue",
   "season": 2026,
   "results": [
